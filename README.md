@@ -1,5 +1,5 @@
 # akani-sons
-The page focuses of employment new technologies through programming languages like Python and Javascript. 
+Welcome to my exploration of the TaskManager project! This page is a guide to understanding how tasks are organized, prioritized, and managed through intelligent algorithms. Here, you’ll find clear explanations of key features, insights into how tasks are scored and sorted, and reflections on the thought process behind each solution. Whether you’re curious about task management logic or just want to see how complex systems are analyzed step by step, this page gives a detailed and approachable look into the project.
 # TaskManager Algorithm Project
 
 A practical exercise demonstrating a task management algorithm with Python, including step-by-step explanation, AI analysis, and reflection.
