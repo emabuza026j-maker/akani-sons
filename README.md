@@ -44,3 +44,37 @@ It can also filter tasks based on specific criteria like due date or category.
 ## Example
 
 ### Input
+# Task Manager Code Exploration
+
+## Algorithm / Feature Explored
+**Calculate Task Priority Score**
+
+This algorithm assigns a numeric score to each task based on priority and urgency, helping the system sort tasks from most to least important.
+
+---
+
+## 1️⃣ Function / Class Identification
+- **File:** calculate_priority_score.py  
+- **Function Name:** calculate_task_score  
+- **Purpose:** Computes a numeric score for each task based on its priority and due date.
+
+---
+
+## 2️⃣ AI Explanation
+**AI Plain English Description:**  
+The `calculate_task_score` function takes a task, assigns a numeric value based on priority (High=3, Medium=2, Low=1), calculates urgency based on the number of days until the due date, combines these into a final score, and returns it.
+
+**Your Interpretation:**  
+The function makes it easy to rank tasks by importance and urgency so that the most critical tasks appear at the top of the list.
+
+---
+
+## 3️⃣ Step-by-Step Walkthrough
+**AI Step-by-Step Breakdown:**  
+1. Receive a task object containing `priority` and optional `due_date`.  
+2. Assign a numeric value to the priority (High=3, Medium=2, Low=1).  
+3. Calculate urgency: fewer days until due date → higher urgency score.  
+4. Add priority score and urgency score to compute final task score.  
+5. Return the task score.  
+
+**Optional Diagram:**  
